@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PruebaKebab</string>
+    <string name="back">Volver</string>
+    <string name="takeaway">Para llevar</string>
+    <string name="dine_in">En local</string>
+    <string name="order_title">Pedido #%1$d · %2$s</string>
+    <string name="order_number">Pedido #%1$d</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_ready">Listo</string>
+    <string name="order_mark_ready">Toca para marcarlo como listo</string>
+    <string name="order_mark_pending">Toca para marcarlo como pendiente</string>
+    <string name="filter_only_pending">Solo pendientes</string>
+    <string name="filter_only_takeaway">Solo para llevar</string>
+    <string name="title_order_detail">Detalle del pedido</string>
+    <string name="title_orders">Pedidos</string>
+    <string name="order_list_subtitle">Consulta cada pedido y su estado.</string>
+    <string name="orders_count">Pedidos visibles: %1$d</string>
+    <string name="empty_orders_title">No hay pedidos</string>
+    <string name="empty_orders_message">No hay pedidos que coincidan. Prueba a cambiar los filtros.</string>
+    <string name="order_details_heading">Detalles del pedido</string>
+    <string name="order_status">Estado del pedido</string>
+    <string name="bread_label">Tipo de pan</string>
+    <string name="meat_label">Tipo de carne</string>
+    <string name="service_label">Servicio</string>
+    <string name="bread_image_description">Tipo de pan: %1$s</string>
+</resources>
