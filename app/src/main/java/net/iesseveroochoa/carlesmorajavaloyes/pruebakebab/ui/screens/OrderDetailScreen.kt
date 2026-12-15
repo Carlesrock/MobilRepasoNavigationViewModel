@@ -26,7 +26,9 @@ import net.iesseveroochoa.carlesmorajavaloyes.pruebakebab.R
 import net.iesseveroochoa.carlesmorajavaloyes.pruebakebab.model.KebabOrder
 
 @Composable
-fun OrderDetailScreen(order: KebabOrder, onToggleReady: (KebabOrder) -> Unit, modifier: Modifier = Modifier) {
+fun OrderDetailScreen(order: KebabOrder
+                      , onToggleReady: (KebabOrder) -> Unit
+                      , modifier: Modifier = Modifier) {
     Column(
         modifier = modifier
             .fillMaxSize()

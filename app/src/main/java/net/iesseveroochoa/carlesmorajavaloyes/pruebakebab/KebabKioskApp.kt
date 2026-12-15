@@ -79,6 +79,8 @@ fun KebabKioskApp(
 
                     entry<OrderDetail> { key ->
                         OrderDetailScreen(
+
+
                             order = uiState.orders.first { it.id == key.pedidoId },
                             onToggleReady = { pedido -> viewModel.toggleListo(pedido.id) }
                         )
